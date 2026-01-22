@@ -1,0 +1,7 @@
+{
+  "name": "Rode's Magic Hands",
+  "description": "Premium house cleaning services in Seattle. Professional, reliable, and detailed cleaning to bring peace and sparkle to your home.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
